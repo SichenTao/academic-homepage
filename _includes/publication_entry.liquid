@@ -41,6 +41,8 @@
       {% if publication.preview_source_url %}</a>{% endif %}
       {% if publication.preview_source_url %}
         <figcaption><a href="{{ publication.preview_source_url }}">Original paper figure</a></figcaption>
+      {% elsif publication.preview_kind == 'illustration' %}
+        <figcaption>Illustration</figcaption>
       {% endif %}
     </figure>
   {% endif %}

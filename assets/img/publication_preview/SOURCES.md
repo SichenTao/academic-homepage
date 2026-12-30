@@ -13,3 +13,7 @@ The publication thumbnails on this site are resized copies of a principal figure
 | `artificial-visual-system-color-fig1.jpg` | `10.1016/j.knosys.2024.111816` | https://www.sciencedirect.com/science/article/pii/S0950705124004507 |
 | `spherical-search-adaptive-fig1.jpg` | `10.1016/j.asoc.2022.109845` | https://www.sciencedirect.com/science/article/pii/S1568494622008948 |
 | `pv-parameter-estimation-fig1.jpg` | `10.1016/j.enconman.2020.113784` | https://www.sciencedirect.com/science/article/pii/S0196890420313078 |
+
+## Illustrations
+
+Files ending in `-illustration.jpg` were drawn for this site. They show the idea of a paper; they are not figures or results from the paper.

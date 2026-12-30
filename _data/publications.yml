@@ -151,6 +151,9 @@
     reason: not_yet_assigned_or_unverified
     source_url: ''
     checked_at: '2026-11-02'
+  preview: /assets/img/publication_preview/equivalence-illustration.jpg
+  preview_alt: "Two differently shaped programs pass through a highlighted hidden layer and come out as the two matching bars of an equals sign"
+  preview_kind: illustration
 - id: vecarp-a-cache-replacement-policy-exploiting-vector-code-context
   title: 'VeCaRP: A Cache Replacement Policy Exploiting Vector Code Context'
   authors:
@@ -375,6 +378,9 @@
     reason: exact_original_abstract_not_yet_verified
     source_url: https://api.crossref.org/works/10.1016%2Fj.asoc.2026.115419
     checked_at: '2026-09-24'
+  preview: /assets/img/publication_preview/product-family-illustration.jpg
+  preview_alt: "Gears, hexagonal nuts and square plates gather around three larger representative parts, forming three softly overlapping families"
+  preview_kind: illustration
 - id: a-level-direction-guided-hierarchical-particle-swarm-optimization-for-wind-farm-layout-optimization
   title: A Level-Direction Guided Hierarchical Particle Swarm Optimization for Wind
     Farm Layout Optimization
@@ -434,6 +440,9 @@
     reason: exact_original_abstract_not_yet_verified
     source_url: https://api.crossref.org/works/10.26599%2FTST.2026.9010059
     checked_at: '2026-09-24'
+  preview: /assets/img/publication_preview/hgpso-illustration.jpg
+  preview_alt: "Three wind farm layouts with their wakes, stacked like steps, with arrows leading from one layout to the next"
+  preview_kind: illustration
 - id: closed-loop-success-history-driven-reconstructed-differential-evolution-for-constrained-multi-objective-optimization
   title: Closed-Loop Success-History Driven Reconstructed Differential Evolution for Constrained Multi-Objective
     Optimization
@@ -1051,6 +1060,9 @@
     reason: exact_original_abstract_not_yet_verified
     source_url: https://arxiv.org/abs/2603.27089
     checked_at: '2026-08-31'
+  preview: /assets/img/publication_preview/rdex-sop-illustration.jpg
+  preview_alt: "On a contour map of a multimodal function, a scattered pale-blue population gathers as a dense golden cluster around the optimum"
+  preview_kind: illustration
 - id: a-dual-roofline-runtime-model-for-capacity-planning-in-shared-backend-llm-multi-agent-social-simulation-a-case-study-of-agentsociety
   title: 'A Dual-Roofline Runtime Model for Capacity Planning in Shared-Backend LLM
     Multi-Agent Social Simulation: A Case Study of AgentSociety'
@@ -2378,6 +2390,9 @@
     reason: official_historical_metric_not_verified
     source_url: https://api.crossref.org/works/10.1038%2Fs41598-025-94734-3
     checked_at: '2026-08-31'
+  preview: /assets/img/publication_preview/ecmo-illustration.jpg
+  preview_alt: "A tube forms a loop with five nodes around a branching tree model, entering in deep blue and leaving in gold"
+  preview_kind: illustration
 - id: a-state-of-the-art-fractional-order-driven-differential-evolution-for-wind-farm-layout-optimization
   title: A State-of-the-Art Fractional Order-Driven Differential Evolution for Wind
     Farm Layout Optimization
@@ -2493,6 +2508,9 @@
     reason: official_historical_metric_not_verified
     source_url: https://api.crossref.org/works/10.3390%2Fmath13020282
     checked_at: '2026-08-31'
+  preview: /assets/img/publication_preview/fode-wf-illustration.jpg
+  preview_alt: "A wind turbine advances along a golden path, with its earlier positions fading behind it"
+  preview_kind: illustration
 - id: a-reinforcement-learning-assisted-fractional-order-differential-evolution-for-solving-wind-farm-layout-optimization-problems
   title: A Reinforcement Learning-Assisted Fractional-Order Differential Evolution
     for Solving Wind Farm Layout Optimization Problems
@@ -3455,6 +3473,9 @@
     reason: exact_original_abstract_not_yet_verified
     source_url: https://arxiv.org/abs/2404.16280
     checked_at: '2026-08-31'
+  preview: /assets/img/publication_preview/rde-illustration.jpg
+  preview_alt: "Three groups of blue streamlines on a smooth function landscape merge into one golden stream that runs along the valley to the optimum"
+  preview_kind: illustration
 - id: a-novel-artificial-visual-system-with-fully-modeled-retinal-direction-selectivity-ganglion-cell-pathway-for-motion-direction-detection-in-grayscale-images
   title: A Novel Artificial Visual System with Fully Modeled Retinal Direction-selectivity
     Ganglion Cell Pathway for Motion Direction Detection in Grayscale Images
@@ -5340,6 +5361,9 @@
     reason: official_historical_metric_not_verified
     source_url: https://api.crossref.org/works/10.3390%2Fmath10162975
     checked_at: '2026-08-31'
+  preview: /assets/img/publication_preview/motion-avs-illustration.jpg
+  preview_alt: "A shaded object on a pixel lattice moves up and to the right; of the eight direction petals around it, the up-right one lights up in gold"
+  preview_kind: illustration
 - id: fitness-distance-balance-with-functional-weights-a-new-selection-method-for-evolutionary-algorithms
   title: 'Fitness-Distance Balance with Functional Weights: A New Selection Method
     for Evolutionary Algorithms'
